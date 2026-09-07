@@ -47,6 +47,7 @@ https://github.com/MVRonkin/Computer-Vision-Course_lec-practice/blob/main/2025/R
 * [Zero-to-Mastery learn pytorch](https://www.learnpytorch.io/)
 * [HF compunity CV course](https://huggingface.co/learn/computer-vision-course/unit0/welcome/welcome)
 * [autonomous-vision course](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/autonomous-vision/lectures/computer-vision/)
+* [VisualGenAI ШАД](https://github.com/dbaranchuk/VisualGenAI)
 
 ## еще более доп. лит.
 * [курс по дифузионкам](https://arxiv.org/pdf/2406.08929)
@@ -74,6 +75,8 @@ https://github.com/MVRonkin/Computer-Vision-Course_lec-practice/blob/main/2025/R
 * [blog ssl](https://lilianweng.github.io/posts/2019-11-10-self-supervised/)
 * [blog pytorch internals](https://blog.ezyang.com/2019/05/pytorch-internals/)
 * [tuning_playbook](https://github.com/google-research/tuning_playbook)
+* [Deep Learning for Astrophysics](https://www.deeplearning4astro.com/)
+* [DEEP LEARNING with Python THIRD EDITION François Chollet](https://deeplearningwithpython.io/chapters/)
   
 ## всякие интересные репозитории
 * [Deep-Learning-From-Scratch](https://github.com/lakshyaag/Deep-Learning-From-Scratch)
